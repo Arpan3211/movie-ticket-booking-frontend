@@ -1,3 +1,3 @@
-import { apiClient } from './client'
+import { apiClient } from '@/shared/api/client'
 
 export const getHealth = () => apiClient.get('/health')

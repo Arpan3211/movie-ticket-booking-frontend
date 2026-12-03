@@ -1,0 +1,6 @@
+/* Login / signup */
+.auth-layout { align-items: center; justify-content: center; padding: 2rem 1rem; gap: 1.5rem; }
+.auth-logo { font-size: 1.6rem; }
+.auth { width: 100%; max-width: 440px; margin: 0; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--surface); }
+.auth-card { padding: 2.5rem; }
+.auth-card form { margin-top: 1.25rem; }
